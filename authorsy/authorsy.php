@@ -2,13 +2,13 @@
 
 /**
  * Plugin Name:       Authorsy
- * Plugin URI:        https://themeplugs.com/
+ * Plugin URI:        https://apselo.com/authorsy
  * Description:       Author box and bio link for WordPress.
- * Version:           1.0.7
+ * Version:           1.0.8
  * Requires at least: 5.2
- * Requires PHP:      7.3
- * Author:            themeplugs
- * Author URI:        https://themeplugs.com/
+ * Requires PHP:      7.4
+ * Author:            apselo
+ * Author URI:        https://apselo.com/
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       authorsy
@@ -53,7 +53,7 @@ final class Authorsy {
      * @return string
      */
     public static function get_version() {
-        return '1.0.7';
+        return '1.0.8';
     }
 
     /**

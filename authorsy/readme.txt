@@ -1,10 +1,10 @@
 === Authorsy – Author Box, Multiple Authors, Guest Authors & Post Rating ===
-Contributors: themeplugs
+Contributors: apselo
 Tags: author box, author profile, multiple authors, guest authors, author bio, post rating, co-authors, author widget
 Requires at least: 5.2
-Tested up to: 6.9
-Stable tag: 1.0.7
-Requires PHP: 7.3
+Tested up to: 7.0
+Stable tag: 1.0.8
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,7 @@ Authorsy is a powerful WordPress author box plugin. Add customizable author prof
 
 Perfect for **blogs, magazines, multi-author sites, or collaborative content**, Authorsy lets you build trust with your audience while giving credit to every contributor.
 
-👉 [Live Demo](https://product.themewinter.com/authorsy/) | [Buy Pro](https://themewinter.com/authorsy/) | [Documentation](https://support.themewinter.com/docs/plugins/docs/authorsy/) | [Roadmaps](https://app.loopedin.io/authorsy)
+👉 [Live Demo](https://apselo.com/authorsy) | [Buy Pro](https://apselo.com/authorsy/) | [Documentation](https://apselo.com/docs/)
 
 ---
 
@@ -41,7 +41,7 @@ Perfect for **blogs, magazines, multi-author sites, or collaborative content**, 
 
 ### 🌟 Authorsy Pro Features
 
-> **Available only in [Authorsy Pro](https://themewinter.com/authorsy/)**  
+> **Available only in [Authorsy Pro](https://apselo.com/authorsy/)**  
 
 - Author Box on Hover  
 - More Author Box Layouts  
@@ -68,6 +68,9 @@ Perfect for **blogs, magazines, multi-author sites, or collaborative content**, 
 ---
 
 ### 🔄 Changelog
+= 1.0.8 = 
+- Tweak: WordPress 7.0 Compatibility
+
 = 1.0.7 =
 - Tweak: Security Performance improvement.  
 - Tweak: WordPress 6.9 Compatibility
@@ -125,9 +128,7 @@ Yes. It works with Gutenberg, Elementor, and other popular builders.
 ---
 
 ### 🔔 More Plugins by Us
-- [Eventin](https://themewinter.com/eventin) – Event management and ticketing.  
-- [WPCafe](https://themewinter.com/wp-cafe/) – Food ordering and restaurant management.  
-- [WP Timetics](https://arraytics.com/timetics) – Appointment and scheduling.  
-- [Poptics](https://aethonic.com/poptics) – AI Powered Popup Builder.  
-- [Booktics](https://arraytics.com/booktics) – Service Booking WordPress Plugin.  
+- [Deposet](https://apselo.com/deposet) – Deposit plugin for WooCommerce.  
+- [Sumtics](https://apselo.com/sumtics/) – AI Summarizer for WordPress.  
+- [Chatics](https://apselo.com/chatics) – N8n Chatboat Widget for WordPress.    
 

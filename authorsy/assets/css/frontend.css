@@ -189,15 +189,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 30px;
-  /* Applies to all tooltips */
-  /* Make the tooltips respond to hover */
-  /* don't show empty tooltips */
-  /* FLOW: UP */
-  /* FLOW: DOWN */
-  /* FLOW: LEFT */
-  /* FLOW: RIGHT */
-  /* KEYFRAMES */
-  /* FX All The Things */
 }
 .ea-like-dislike-btn button {
   background-color: transparent;
@@ -241,6 +232,9 @@
 .ea-like-dislike-btn [tooltip] {
   position: relative; /* opinion 1 */
 }
+.ea-like-dislike-btn {
+  /* Applies to all tooltips */
+}
 .ea-like-dislike-btn [tooltip]::before,
 .ea-like-dislike-btn [tooltip]::after {
   text-transform: none; /* opinion 2 */
@@ -278,13 +272,22 @@
   color: #fff;
   z-index: 1000; /* absurdity 2 */
 }
+.ea-like-dislike-btn {
+  /* Make the tooltips respond to hover */
+}
 .ea-like-dislike-btn [tooltip]:hover::before,
 .ea-like-dislike-btn [tooltip]:hover::after {
   display: block;
 }
+.ea-like-dislike-btn {
+  /* don't show empty tooltips */
+}
 .ea-like-dislike-btn [tooltip=""]::before,
 .ea-like-dislike-btn [tooltip=""]::after {
   display: none !important;
+}
+.ea-like-dislike-btn {
+  /* FLOW: UP */
 }
 .ea-like-dislike-btn [tooltip]:not([flow])::before,
 .ea-like-dislike-btn [tooltip][flow^=up]::before {
@@ -303,6 +306,9 @@
   left: 50%;
   transform: translate(-50%, -0.5em);
 }
+.ea-like-dislike-btn {
+  /* FLOW: DOWN */
+}
 .ea-like-dislike-btn [tooltip][flow^=down]::before {
   top: 100%;
   border-top-width: 0;
@@ -316,6 +322,9 @@
   left: 50%;
   transform: translate(-50%, 0.5em);
 }
+.ea-like-dislike-btn {
+  /* FLOW: LEFT */
+}
 .ea-like-dislike-btn [tooltip][flow^=left]::before {
   top: 50%;
   border-right-width: 0;
@@ -327,6 +336,9 @@
   top: 50%;
   right: calc(100% + 5px);
   transform: translate(-0.5em, -50%);
+}
+.ea-like-dislike-btn {
+  /* FLOW: RIGHT */
 }
 .ea-like-dislike-btn [tooltip][flow^=right]::before {
   top: 50%;
@@ -340,6 +352,9 @@
   left: calc(100% + 15px);
   transform: translate(0.5em, -50%);
 }
+.ea-like-dislike-btn {
+  /* KEYFRAMES */
+}
 @keyframes tooltips-vert {
   to {
     opacity: 0.9;
@@ -351,6 +366,9 @@
     opacity: 0.9;
     transform: translate(0, -50%);
   }
+}
+.ea-like-dislike-btn {
+  /* FX All The Things */
 }
 .ea-like-dislike-btn [tooltip]:not([flow]):hover::before,
 .ea-like-dislike-btn [tooltip]:not([flow]):hover::after,

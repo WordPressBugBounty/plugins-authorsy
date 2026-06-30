@@ -32,7 +32,8 @@ class Base {
      */
     public function init() {
         // Initialize classes.   
-        Settings\Api_Settings::instance();  
+        Settings\Api_Settings::instance();
+        Settings\Api_Author_Plugins::instance();
         EnqueueInline\Enqueue_Inline::instance()->init();
         Admin\Hooks::instance()->init();
         Authors\Hooks::instance()->init();
