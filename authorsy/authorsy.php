@@ -4,7 +4,7 @@
  * Plugin Name:       Authorsy
  * Plugin URI:        https://apselo.com/authorsy
  * Description:       Author box and bio link for WordPress.
- * Version:           1.0.8
+ * Version:           1.0.9
  * Requires at least: 5.2
  * Requires PHP:      7.4
  * Author:            apselo
@@ -53,7 +53,7 @@ final class Authorsy {
      * @return string
      */
     public static function get_version() {
-        return '1.0.8';
+        return '1.0.9';
     }
 
     /**

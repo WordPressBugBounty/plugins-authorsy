@@ -2,8 +2,8 @@
 Contributors: apselo
 Tags: author box, author profile, multiple authors, guest authors, author bio, post rating, co-authors, author widget
 Requires at least: 5.2
-Tested up to: 7.0
-Stable tag: 1.0.8
+Tested up to: 7.2
+Stable tag: 1.0.9
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -68,7 +68,13 @@ Perfect for **blogs, magazines, multi-author sites, or collaborative content**, 
 ---
 
 ### 🔄 Changelog
-= 1.0.8 = 
+= 1.0.9 =
+- Fix: Security issue fixed – validate and encode author IDs from admin routes before building REST requests (CSRF).
+- Fix: Author edit page now falls back to the current user when no valid ID is given.
+- Tweak: Ship production build of admin and frontend scripts.
+- Tweak: WordPress 7.2 Compatibility
+
+= 1.0.8 =
 - Tweak: WordPress 7.0 Compatibility
 
 = 1.0.7 =

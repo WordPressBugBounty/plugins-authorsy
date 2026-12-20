@@ -262,7 +262,8 @@ final class Bootstrap {
             $localize_obj = array(
                 'site_url'            => site_url(),
                 'admin_url'           => admin_url(),
-                'nonce'               => wp_create_nonce( 'wp_rest' ),   
+                'nonce'               => wp_create_nonce( 'wp_rest' ),
+                'current_user_id'     => get_current_user_id(),
                 'isPro'               => class_exists('AuthorsyPro') ? true : false
             );
             wp_localize_script( 'authorsy-dashboard-scripts', 'authorsy', $localize_obj );
